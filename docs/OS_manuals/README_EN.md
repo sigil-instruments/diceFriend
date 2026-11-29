@@ -1,6 +1,6 @@
 # diceFriend - English OS manuals
 
-Updated 2026-11-23. 30 OS packages in publication order.
+Updated 2026-11-29. 32 OS packages in publication order.
 
 | No. | OS | Read manual | Download PDF |
 |---|---|---|---|
@@ -34,5 +34,7 @@ Updated 2026-11-23. 30 OS packages in publication order.
 | 28 | Lancuh_OS | [Markdown](Lancuh_OS_40_manual_EN.md) | [PDF](pdf/EN/Lancuh_OS_40_manual_EN.pdf) |
 | 29 | Imp_OS | [Markdown](ImpOS_40_manual_EN.md) | [PDF](pdf/EN/ImpOS_40_manual_EN.pdf) |
 | 30 | Mieso_OS | [Markdown](Mieso_OS_40_manual_EN.md) | [PDF](pdf/EN/Mieso_OS_40_manual_EN.pdf) |
+| 31 | Buk_OS | [Markdown](BukOS_40_manual_EN.md) | [PDF](pdf/EN/BukOS_40_manual_EN.pdf) |
+| 32 | Szmer_OS | [Markdown](Szmer_OS_40_manual_EN.md) | [PDF](pdf/EN/Szmer_OS_40_manual_EN.pdf) |
 
 [Quick Start cards and complete collection](Quick_Start_Cards_A4_EN/README.md)

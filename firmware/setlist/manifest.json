@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-11-23 19:15",
+ "built": "2026-11-29 20:27",
  "os": [
   {
    "id": "Drzazga",
@@ -104,22 +104,22 @@
     {
      "file": "firmware/setlist/Blip/s0.hex",
      "kb": 60,
-     "sha256": "bca29fd07e5b4208cb83a12a4ba6ba38f0d503a38c6186cb037e536a3885c343"
+     "sha256": "4e8de178f3cda162c63d580ef128b108ec3d3f916825af318645c115ebb002b8"
     },
     {
      "file": "firmware/setlist/Blip/s1.hex",
      "kb": 60,
-     "sha256": "538f63a6c6b8470f267792c00888b70256b67e1a6107c97fbaac3f1752c1abe3"
+     "sha256": "1802ad25c4602563350ed7504582f8af8312ecf20db0b2ef0ad039519b58a109"
     },
     {
      "file": "firmware/setlist/Blip/s2.hex",
      "kb": 60,
-     "sha256": "14ff27e229b529df5f110b2480a63b2aaa6cebe990eed3f99797c66056723ede"
+     "sha256": "f3c729608d9f5a77c580ebbf34f898bab6aad82fe8805c84674184dc2cdc3cfc"
     },
     {
      "file": "firmware/setlist/Blip/s3.hex",
      "kb": 60,
-     "sha256": "270fa22be2479f6a1f61755dfe0aefad91ce819d40bd2584b76b73dce081ae21"
+     "sha256": "e0539e0870565abc308fbe61501f7b02ff34b2e1eac1969f4b30566cc816c2c1"
     }
    ]
   },
@@ -900,6 +900,66 @@
      "file": "firmware/setlist/Mieso/s3.hex",
      "kb": 69,
      "sha256": "aa50335d316a205e67de5f2c8ee38fa91b62d7c1764c5c8ccc47177ba6544d03"
+    }
+   ]
+  },
+  {
+   "id": "Buk",
+   "name": "Buk_OS",
+   "dir": "BukOS_40",
+   "version": "",
+   "desc": "oscylator złożony · bramka low pass · melodie z rejestru przesuwnego",
+   "descEn": "complex oscillator · low pass gate · shift-register melodies",
+   "slots": [
+    {
+     "file": "firmware/setlist/Buk/s0.hex",
+     "kb": 57,
+     "sha256": "ec158a1dfae46327c352b6057559d9b5b50fb6410c05f31fe613d0b3746f3d58"
+    },
+    {
+     "file": "firmware/setlist/Buk/s1.hex",
+     "kb": 57,
+     "sha256": "cb97bb68854c3d6a0d142aa90246f78c1d42839b1b498644acae32b1985acdb0"
+    },
+    {
+     "file": "firmware/setlist/Buk/s2.hex",
+     "kb": 57,
+     "sha256": "06fc9382665761ab30ec9cab18620ddad7ddb8b91343f9d7da3d09f82428c538"
+    },
+    {
+     "file": "firmware/setlist/Buk/s3.hex",
+     "kb": 57,
+     "sha256": "fe2b8902dba02a71c2f3315d18208cd9921a10ffe794821c2baa7b19e0e8af8d"
+    }
+   ]
+  },
+  {
+   "id": "Szmer",
+   "name": "Szmer_OS",
+   "dir": "Szmer_OS_40",
+   "version": "",
+   "desc": "dzwonki i cisza · kaskady uderzeń · bramka low pass",
+   "descEn": "chimes and silence · cascading strikes · low pass gate",
+   "slots": [
+    {
+     "file": "firmware/setlist/Szmer/s0.hex",
+     "kb": 58,
+     "sha256": "171e72559d7cba6a1231c49cdd6e703cca3a38967838c45a7d22d516089eb04f"
+    },
+    {
+     "file": "firmware/setlist/Szmer/s1.hex",
+     "kb": 58,
+     "sha256": "dfba69f567bc838b9c3b68842ff24be48ef0c72132342d561b153d1bf53223a5"
+    },
+    {
+     "file": "firmware/setlist/Szmer/s2.hex",
+     "kb": 58,
+     "sha256": "8fe35b66f77486ba17c282a790492ab6990c4f9f48ef870408ae830a19e9ee8f"
+    },
+    {
+     "file": "firmware/setlist/Szmer/s3.hex",
+     "kb": 58,
+     "sha256": "174f6ed4dab6848d3dd0cec301f8603969845414b79a7f296999c648227b9546"
     }
    ]
   }

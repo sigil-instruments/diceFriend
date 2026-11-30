@@ -1,8 +1,8 @@
 # English Quick Start cards
 
-32 one-page A4 cards in publication order.
+33 one-page A4 cards in publication order.
 
-[Complete 32-page collection](diceFriend_All_OS_Quick_Start_A4_EN.pdf)
+[Complete 33-page collection](diceFriend_All_OS_Quick_Start_A4_EN.pdf)
 
 1. [Modal_OS](ModalOS_Quick_Start_A4_EN.pdf)
 2. [Run_OS](RunOS_Quick_Start_A4_EN.pdf)
@@ -36,3 +36,4 @@
 30. [Mieso_OS](Mieso_OS_Quick_Start_A4_EN.pdf)
 31. [Buk_OS](BukOS_Quick_Start_A4_EN.pdf)
 32. [Szmer_OS](Szmer_OS_Quick_Start_A4_EN.pdf)
+33. [Smear_OS](Smear_OS_Quick_Start_A4_EN.pdf)

@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-11-29 20:27",
+ "built": "2026-11-30 09:24",
  "os": [
   {
    "id": "Drzazga",
@@ -960,6 +960,36 @@
      "file": "firmware/setlist/Szmer/s3.hex",
      "kb": 58,
      "sha256": "174f6ed4dab6848d3dd0cec301f8603969845414b79a7f296999c648227b9546"
+    }
+   ]
+  },
+  {
+   "id": "Smear",
+   "name": "Smear_OS",
+   "dir": "Smear_OS_40",
+   "version": "0.2",
+   "desc": "broken ambient · oddychająca plama szumu · ewoluujący puls glitchowy",
+   "descEn": "broken ambient · breathing noise smear · evolving glitch pulse",
+   "slots": [
+    {
+     "file": "firmware/setlist/Smear/s0.hex",
+     "kb": 78,
+     "sha256": "b07389f15962d33c0cae6970a5ae1b340d079890597c363de2e6e19e2ee9bcb1"
+    },
+    {
+     "file": "firmware/setlist/Smear/s1.hex",
+     "kb": 78,
+     "sha256": "3c2bbd771944675747fc772c5be2ab0516c37598821643e814563ceba74bcb16"
+    },
+    {
+     "file": "firmware/setlist/Smear/s2.hex",
+     "kb": 78,
+     "sha256": "18b3766e5edf18266175a13687ece9ae08486177eeec82cbded931fe45828912"
+    },
+    {
+     "file": "firmware/setlist/Smear/s3.hex",
+     "kb": 78,
+     "sha256": "252a451c781d2520b7dceebe0d4017394c80479e1809598b0d4a25aed9c5aea3"
     }
    ]
   }

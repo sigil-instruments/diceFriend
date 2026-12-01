@@ -1,5 +1,7 @@
 # RELAB_OS - manual
 
+Version 0.3 (December 2026).
+
 RELAB_OS is a five-voice percussive and noise-based organism of time. It does not divide sound into kick, snare, and hi-hat. Five coupled mechanisms build a shared pulse, displace its phases, and process the memory of previous events. The result remains rhythmic without being locked to a stable meter.
 
 ## Quick start
@@ -14,12 +16,14 @@ RELAB_OS is a five-voice percussive and noise-based organism of time. It does no
 ## Five mechanisms
 
 - TORQUE - two weighted, mutually modulated rotors.
-- SHEET - a bending metal sheet with unstable phase modulation and feedback.
+- SHEET - a hollow wooden log: a low, resonant knock.
 - ARC - bursts of discharge, comparators, and folding.
-- FRICTION - friction, sample-and-hold, and locking logic.
+- FRICTION - a dry, higher wooden block.
 - WRECKAGE - two conflicting memory readers processing previous events.
 
-The mechanisms have no fixed rhythmic roles. The timbre of each event depends on the state of the complete network at that moment.
+The mechanisms have no fixed rhythmic roles. The timbre of each event depends on the state of the complete network at that moment. ARC is the only hi-hat-like sound in the high register; the two wooden voices keep it easy to tell apart.
+
+Every event draws its own tail length from the network, so no two tails are the same. Some hits return a moment later (roughly 0.1 to 0.6 s), quieter and with a soft swell, as if coming back from the room.
 
 ## Panel layers
 
@@ -31,10 +35,12 @@ SHIFT is a layer switch. The upper indicator means SHIFT and the lower indicator
 | P2 | RELATION - straight to curved relationships | CROSS MOD - coupling depth |
 | P3 | ERASE - dissolution of the pulse | DECAY - event overlap time |
 | P4 | MATERIAL - balance of the five mechanisms | SLIP RANGE - range of time bending |
-| P5 | MEMORY - amount of displaced remains | MEMORY SCAN - memory reading position |
+| P5 | MEMORY - displaced remains and delayed returns | MEMORY SCAN - memory reading position |
 | P6 | PRESSURE - avalanche energy and intensity | DRIVE - repetitions and digital crushing |
 
-Memory micro-edits begin to emerge above roughly 20% DENSITY. DENSITY controls how often they occur, while DRIVE creates more repetitions, shorter fragments, direction reversals, and lower resolution. These glitches arise from the network phases and do not increase MIDI Out density.
+The intensity knobs (DENSITY, ERASE, MEMORY, PRESSURE, CROSS MOD, DECAY, DRIVE) use a gentle curve across the whole rotation: the full turn is a usable maximum, not an overload.
+
+Memory micro-edits begin to emerge above roughly 40% DENSITY. DENSITY controls how often they occur, while DRIVE creates more repetitions, shorter fragments, direction reversals, and lower resolution. These glitches arise from the network phases and do not increase MIDI Out density.
 
 ## Modes and touch pads
 
@@ -46,7 +52,7 @@ Memory micro-edits begin to emerge above roughly 20% DENSITY. DENSITY controls h
 
 ### TS - touch synthesis
 
-T1, T2, and T3 open the TORQUE, SHEET, and FRICTION regions respectively. A voice remains open until the pad is released. MIDI can address all five mechanisms.
+T1, T2, and T3 open the TORQUE, SHEET, and FRICTION regions respectively. A voice remains open until the pad is released; wood cannot sustain, so a held SHEET or FRICTION pad plays a slow wooden roll. MIDI can address all five mechanisms.
 
 ## DICE and bootloader
 
@@ -93,4 +99,4 @@ Events from all five mechanisms form a deterministic melodic line on channel 1 a
 
 ## Practical notes
 
-RELAB_OS can produce a very wide range of levels and densities. After a catastrophic mutation, reduce PRESSURE, DRIVE, and CROSS MOD first. There is no preset memory; the state lasts only until restart or the next mutation.
+RELAB_OS can still produce a wide range of levels and densities. After a catastrophic mutation, reduce PRESSURE, DRIVE, and CROSS MOD first. There is no preset memory; the state lasts only until restart or the next mutation.

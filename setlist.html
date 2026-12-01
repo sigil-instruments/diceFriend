@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>diceFriend // setlista</title>
+<title>diceFriend // setlist</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   /* Tokens as in dicefriend_flasher.html / styles.css of the diceFriend site. */
@@ -49,7 +49,6 @@
 <body>
 <header>
   <div class="logo">sigil instruments / <span>diceFriend</span> / setlist</div>
-  <div class="lang"><button type="button" data-lang="pl">PL</button><button type="button" data-lang="en">EN</button></div>
 </header>
 <main>
   <h1 data-t="title"></h1>
@@ -120,15 +119,10 @@
   };
   var EOF = ":00000001FF";
   var BASE = "firmware/setlist/";
-  var manifest = null, lang = "pl";
+  var manifest = null, lang = "en";
   var $ = function (id) { return document.getElementById(id); };
 
-  function pickLang() {
-    var m = /[?&]lang=(pl|en)/.exec(location.search);
-    if (m) return m[1];
-    try { var s = localStorage.getItem("dicefriend-lang"); if (s === "en" || s === "pl") return s; } catch (e) {}
-    return "pl";
-  }
+  function pickLang() { return "en"; }
 
   function applyLang() {
     var t = T[lang], i, els = document.querySelectorAll("[data-t]");
@@ -248,12 +242,6 @@
     })(k);
   };
 
-  var lb = document.querySelectorAll(".lang button");
-  for (var i = 0; i < lb.length; i++) lb[i].onclick = function () {
-    lang = this.getAttribute("data-lang");
-    try { localStorage.setItem("dicefriend-lang", lang); } catch (e) {}
-    applyLang();
-  };
 
   lang = pickLang();
   applyLang();

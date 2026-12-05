@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-12-01 13:36",
+ "built": "2026-12-05 10:03",
  "os": [
   {
    "id": "Drzazga",
@@ -104,22 +104,22 @@
     {
      "file": "firmware/setlist/Blip/s0.hex",
      "kb": 60,
-     "sha256": "4e8de178f3cda162c63d580ef128b108ec3d3f916825af318645c115ebb002b8"
+     "sha256": "ac6248777094877664924c72bef0912f79503710ffa51da642e5084b7c317849"
     },
     {
      "file": "firmware/setlist/Blip/s1.hex",
      "kb": 60,
-     "sha256": "1802ad25c4602563350ed7504582f8af8312ecf20db0b2ef0ad039519b58a109"
+     "sha256": "8ea3a3423d6d04e29b9f835a4ee62781886478c3ba102604e143db149fbec57a"
     },
     {
      "file": "firmware/setlist/Blip/s2.hex",
      "kb": 60,
-     "sha256": "f3c729608d9f5a77c580ebbf34f898bab6aad82fe8805c84674184dc2cdc3cfc"
+     "sha256": "8668019d0c1210291e13399e30d73d0400716de70f59658625a9dad9ae008f2e"
     },
     {
      "file": "firmware/setlist/Blip/s3.hex",
      "kb": 60,
-     "sha256": "e0539e0870565abc308fbe61501f7b02ff34b2e1eac1969f4b30566cc816c2c1"
+     "sha256": "9267545bf4ef21a741e1427614860dbd991ae3746e7c269b73ec9f7c50a7e6a3"
     }
    ]
   },
@@ -434,22 +434,22 @@
     {
      "file": "firmware/setlist/SixOp/s0.hex",
      "kb": 80,
-     "sha256": "8e506d1bb2810880b2c228cc1af513489a4b7496524e71aeb0a454ff2fa59cb8"
+     "sha256": "80fef3cca0db5c04c23d93e1169b7e6af4c7dfce18f3b5bba185c9838225d492"
     },
     {
      "file": "firmware/setlist/SixOp/s1.hex",
      "kb": 80,
-     "sha256": "e661b14b8e076b8a5c5e3cdf05e9a4fa92c68655c3c755b71f528dcc043e2358"
+     "sha256": "a6752efac639bc755350d57bd387e4be06bd4362e1f8c64049080c45b148d6c5"
     },
     {
      "file": "firmware/setlist/SixOp/s2.hex",
      "kb": 80,
-     "sha256": "72c643d98c7774ae31589f484ec1cff9b71dd31c252ed548c9a1cdcd03f6db28"
+     "sha256": "70d3a3c05621ee7ae9682377b1110eaab95d4836246efd96131c134c37c82919"
     },
     {
      "file": "firmware/setlist/SixOp/s3.hex",
      "kb": 80,
-     "sha256": "37e4ab71ec3f0cf1213e37c6aa234cccc91cc3f78c84ee0d38148807d6dac161"
+     "sha256": "f89be5299fe1fde8ebf1fad8fc69d4f823c8018189d1dafad77ce3737150d3cb"
     }
    ]
   },

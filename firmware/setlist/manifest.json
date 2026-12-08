@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-12-05 10:03",
+ "built": "2026-12-08 18:05",
  "os": [
   {
    "id": "Drzazga",
@@ -313,23 +313,23 @@
    "slots": [
     {
      "file": "firmware/setlist/Modal/s0.hex",
-     "kb": 76,
-     "sha256": "2780b414986cd566b1f4666a3ce8241ac3b2cce33008eb92f926c7241c1ad005"
+     "kb": 77,
+     "sha256": "006742ae38fa1b93c1a60b0edfd9a7a36ebf65e4e76e3d796fe9f7b9076d86d5"
     },
     {
      "file": "firmware/setlist/Modal/s1.hex",
-     "kb": 76,
-     "sha256": "2035002d5455b2cc28389e563d368fb46a8724b7d8b1ee59a1c001747f874f47"
+     "kb": 77,
+     "sha256": "5e1cf3dbc604ebd930886857288f9365b9f761ff61dc48a429d3f65da47c879c"
     },
     {
      "file": "firmware/setlist/Modal/s2.hex",
-     "kb": 76,
-     "sha256": "35d4784252ee5996319c41a8551777ddf258c16f2359d4c83dce48fbc6fa550d"
+     "kb": 77,
+     "sha256": "7039b9c57a1bb8f260f80807810550502ad9f6bc5f54dda593c1acf31e3f139d"
     },
     {
      "file": "firmware/setlist/Modal/s3.hex",
-     "kb": 76,
-     "sha256": "0c5704e9ce86e93df2416de10487f8a278d1aaa381315c5cee9967f757b2c018"
+     "kb": 77,
+     "sha256": "328b821ec44eb83feac9a2ea1dc5c847c9d71ab2c06dbd5741a858c239d0eeaa"
     }
    ]
   },
@@ -990,6 +990,36 @@
      "file": "firmware/setlist/Smear/s3.hex",
      "kb": 78,
      "sha256": "252a451c781d2520b7dceebe0d4017394c80479e1809598b0d4a25aed9c5aea3"
+    }
+   ]
+  },
+  {
+   "id": "Serv",
+   "name": "Serv_OS",
+   "dir": "Serv_OS_40",
+   "version": "0.1",
+   "desc": "patch w stylu Serge · świergoty, odbijające się kołatanie, statyka · krosowane",
+   "descEn": "serge-style patch · chirps, bouncing rattles, static · cross-patched",
+   "slots": [
+    {
+     "file": "firmware/setlist/Serv/s0.hex",
+     "kb": 66,
+     "sha256": "9f57bd9f8cd4c7dec614ced5a070371210af2f762fd5d2db8a64cce013a25479"
+    },
+    {
+     "file": "firmware/setlist/Serv/s1.hex",
+     "kb": 66,
+     "sha256": "db768d6c96152ba2f37fdfd14acb61dae575e7393741888b440b86525c0a7386"
+    },
+    {
+     "file": "firmware/setlist/Serv/s2.hex",
+     "kb": 66,
+     "sha256": "a764919230679d9b75a68c0c1ec6e2791a29e9244c79af956f8b3bc67ad4b15a"
+    },
+    {
+     "file": "firmware/setlist/Serv/s3.hex",
+     "kb": 66,
+     "sha256": "67661ecebdecdd15b534f560a146bb64910e4bc97201ae392878bba68c989b71"
     }
    ]
   }

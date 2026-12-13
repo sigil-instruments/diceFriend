@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-12-08 18:05",
+ "built": "2026-12-13 13:06",
  "os": [
   {
    "id": "Drzazga",
@@ -254,22 +254,22 @@
     {
      "file": "firmware/setlist/Fracture/s0.hex",
      "kb": 71,
-     "sha256": "96913e5b92eda0f527f80379793e58bc8652e86dd83e9d976d15c40bf9ca19ce"
+     "sha256": "1ce86be6ff998d4b3abb70171b32c83d1b0dbf8591ef0e886430ec0981b60190"
     },
     {
      "file": "firmware/setlist/Fracture/s1.hex",
      "kb": 71,
-     "sha256": "458c22705df6c60baf3a33a057b08fdc9b3c96d24426c105df2731ffcd8dd1c7"
+     "sha256": "23879899f451e908be2d7b6183d216347837d2ae255449023b37b79ac516efdf"
     },
     {
      "file": "firmware/setlist/Fracture/s2.hex",
      "kb": 71,
-     "sha256": "2ee993601898baa3a385541af7ecc54bb32372e06999b31a6126f52d2f240c1d"
+     "sha256": "257996a1161651bd9d3472f0f515468c43ebf32e0a68022d7a0aecc4f020ec85"
     },
     {
      "file": "firmware/setlist/Fracture/s3.hex",
      "kb": 71,
-     "sha256": "e80dda03bd8398753566153368fa288f816b67335de34f71304e559edb0b1664"
+     "sha256": "9b8614451b78e809075f3fa8aa1a47744983ded9732c3b46d81447859347c686"
     }
    ]
   },
@@ -464,22 +464,22 @@
     {
      "file": "firmware/setlist/Perc/s0.hex",
      "kb": 53,
-     "sha256": "ab5d5ee7527d5b5a83021c4f922b8498c617a37c040ac991af9c5749933ebf0b"
+     "sha256": "68fc9662573207cf581ec04348414636854325f00ed8976b39804066f575084b"
     },
     {
      "file": "firmware/setlist/Perc/s1.hex",
      "kb": 52,
-     "sha256": "d981fe6fc5218867f22b000313edeb9d2d8768c674a24d8295e82082f29ba5ea"
+     "sha256": "c895b0f01453898348a5991b8bd3ef64b43c9e63a9a396a30ffb158ede9aa484"
     },
     {
      "file": "firmware/setlist/Perc/s2.hex",
      "kb": 52,
-     "sha256": "00aba2a6657d48983ab7e8ce6c5c811538625dcd8a38277253ea6ed12dde151f"
+     "sha256": "87e22bf1ae658af18ef595d9365265384127926c42b0d166a59e6decc7aa7106"
     },
     {
      "file": "firmware/setlist/Perc/s3.hex",
      "kb": 52,
-     "sha256": "7fb4a5f7477d362e6c03584dfd1c97ad9d117d083e49e953fa82b55652724ee4"
+     "sha256": "1e0bb548f26057ebb9a5cdfa003741eeedbe238eb8c2ef0861b72d22fab0932a"
     }
    ]
   },

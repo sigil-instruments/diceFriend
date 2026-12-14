@@ -1,6 +1,6 @@
 # KlatkaOS - LEFT manual
 
-Version: 2026-12-14 (v0.3). Hardware: diceFriend LEFT, Teensy 4.0.
+Version: 2026-12-14 (v0.4). Hardware: diceFriend LEFT, Teensy 4.0.
 
 KlatkaOS ("klatka" is Polish for cage) sits somewhere between a burst generator and a Geiger counter on steroids. It has very little source sound and a lot of what happens to it. Avalanches of soft, organic noise grains strike a resonant object tuned by random voltages, not notes. The object is pushed into fixed resonant bands that start talking by themselves, then into a long delay with a spring in the loop, where the tails mutate on every pass. Parasitic crosstalk adds beatings and ghost oscillators. At the end, the CAGE holds it all back: the harder the sound pushes, the tighter the bars. It is made to be played from a modular system through CV.
 
@@ -71,7 +71,7 @@ The output passes through a breathing compressor. The louder the sound pushes, t
 - T1 touch: an avalanche now. T1 hold: the avalanche is sustained and grows denser for 2 seconds; on release it dies out naturally.
 - T2: FREEZE (see below).
 - T3 touch: scatter: new voltages for the current stage, a ping on every filter and new reads of the tails. T3 hold: shake: the voltages are redrawn about every 120 ms while you hold.
-- CV1 and MIDI Clock steps move the stage sequencer and add a small burst.
+- CV1 edges move the stage sequencer and add a small burst. MIDI Clock steps only move the stages: the object changes in time with the DAW, but the clock does not tap the beat.
 
 ## TS mode
 
@@ -105,7 +105,7 @@ KlatkaOS has no internal tempo: in AS its own clock is the ÷N click counter.
 
 - Priority: CV1, then MIDI Clock. MIDI Clock is blocked for 20 seconds after the last CV1 edge.
 - While an external clock leads, and for 30 seconds after it stops, the ÷N counter does not move the stages. Only the external steps do.
-- AS: one external step = one stage step + a small burst. TS: a CV1 edge opens the gate; a MIDI clock step opens it for 120 ms.
+- AS: a CV1 edge = one stage step + a small burst; a MIDI Clock step = one stage step, with no strike of its own. TS: a CV1 edge opens the gate; a MIDI clock step opens it for 120 ms.
 - CV1: a pulse counts only if it is at least 50 µs long; CV1 takes over after two edges 1 ms to 10 s apart. Single spikes on an unpatched CV1 are ignored. This also means the first pulse or gate after a long silence is skipped.
 - MIDI Clock is received at 24 PPQN; every 6 clocks (a 16th) is one step. Stop stops the steps and closes the gates; Start or Continue resumes.
 

@@ -1,6 +1,6 @@
 # KlatkaOS - LEFT manual
 
-Version: 2026-12-14 (v0.2). Hardware: diceFriend LEFT, Teensy 4.0.
+Version: 2026-12-14 (v0.3). Hardware: diceFriend LEFT, Teensy 4.0.
 
 KlatkaOS ("klatka" is Polish for cage) sits somewhere between a burst generator and a Geiger counter on steroids. It has very little source sound and a lot of what happens to it. Avalanches of soft, organic noise grains strike a resonant object tuned by random voltages, not notes. The object is pushed into fixed resonant bands that start talking by themselves, then into a long delay with a spring in the loop, where the tails mutate on every pass. Parasitic crosstalk adds beatings and ghost oscillators. At the end, the CAGE holds it all back: the harder the sound pushes, the tighter the bars. It is made to be played from a modular system through CV.
 
@@ -38,7 +38,7 @@ The lower switch position selects the NS layer, the upper position the SHIFT lay
 | P3 | Q: the struck object, from a dry knock (Q about 1.5) to long ringing (Q about 300) | EQ DRIVE: how hard the object is pushed into the fixed resonant bands; past halfway the bands feed themselves and start talking |
 | P4 | FEEDBACK: delay feedback; the top of the range goes past unity, held by the inner cage | SPRING: spring reverb inside the delay loop, metal and dirt |
 | P5 | TIME: delay time, 20 ms to 2.9 s; changes glide like tape and bend the pitch | MUTATION: how much the tails change on each pass: tone and time drift, grains read from the loop memory, octaves and reverse at the top |
-| P6 | CAGE: how tightly the sound is held, from loose to a deep, breathing squeeze | BLEED: crosstalk between the parts, ground-return modulation and ghost oscillators |
+| P6 | CAGE: how tightly the sound is held, from loose to a deep, breathing squeeze; the overall level stays about the same | BLEED: crosstalk between the parts, ground-return modulation and ghost oscillators |
 
 ## How the sound is made
 
@@ -64,7 +64,7 @@ The level of each filter modulates its neighbour's frequency. A shared "ground r
 
 ### Cage
 
-The output passes through a breathing compressor. The louder the sound pushes, the deeper it is pressed down, the darker it gets and the more it trembles. A quiet organic bed of brown noise whispers through the object in AS, so the cage always has something to hold.
+The output passes through a breathing compressor. The louder the sound pushes, the deeper it is pressed down, the darker it gets and the more it trembles. CAGE does not turn the volume down: an automatic make-up keeps the overall level about the same, so turning it up flattens the sound instead. Clicks and avalanches hit the bars, the quiet bed between them swells up, and the sound breathes. A quiet organic bed of brown noise whispers through the object in AS, so the cage always has something to hold.
 
 ## AS mode
 

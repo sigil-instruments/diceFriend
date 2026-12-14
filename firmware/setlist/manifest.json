@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-12-14 10:55",
+ "built": "2026-12-14 19:03",
  "os": [
   {
    "id": "Drzazga",
@@ -1057,29 +1057,29 @@
    "id": "Klatka",
    "name": "Klatka_OS",
    "dir": "KlatkaOS_40",
-   "version": "0.2",
+   "version": "0.3",
    "desc": "noise avalanches · resonant filters · spring delay",
    "descEn": "noise avalanches · resonant filters · spring delay",
    "slots": [
     {
      "file": "firmware/setlist/Klatka/s0.hex",
      "kb": 61,
-     "sha256": "51d1310411dc92039981111dba39af4affcaa9c6c95acf3d83550ebdee0de300"
+     "sha256": "917a6a6741d921845ee10b3f184225ef130af14daf085b3c6729c98026e0b856"
     },
     {
      "file": "firmware/setlist/Klatka/s1.hex",
      "kb": 61,
-     "sha256": "de6eb0ea7de57ec0c3b7686ec16615142a7819274bd2f4abd9a2338ba51fc78e"
+     "sha256": "0d80b38828f232d2f8a574608e299c7303d95ef872c6b29c4cd0814ad4fb345a"
     },
     {
      "file": "firmware/setlist/Klatka/s2.hex",
      "kb": 61,
-     "sha256": "894ad58c432395e810cb0f363e05fbea7977089ca3b1979a769aba656615a81d"
+     "sha256": "69bceb264a6b2cb6bcc716fac41c1e2c9a5cd14a4e6d457b29686c63189b7125"
     },
     {
      "file": "firmware/setlist/Klatka/s3.hex",
      "kb": 61,
-     "sha256": "07ffe18c313f5176bc75dab171b7c30960d015ad5d59d403b9f22b1db2bf4201"
+     "sha256": "988ceae240ab538c82c6347a870407ca381d755a96dfd33c8944a5cb9b813019"
     }
    ]
   }

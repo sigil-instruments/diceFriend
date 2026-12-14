@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-12-13 13:06",
+ "built": "2026-12-14 10:55",
  "os": [
   {
    "id": "Drzazga",
@@ -133,23 +133,23 @@
    "slots": [
     {
      "file": "firmware/setlist/4S/s0.hex",
-     "kb": 58,
-     "sha256": "c922436eb95fd80ec0899463df835a719d389eee1e93b14abf6ec8e7af34c833"
+     "kb": 59,
+     "sha256": "c0882d2572fbddba137d95634c9e0e38c81746d0999c32e4dec9788cc28ca848"
     },
     {
      "file": "firmware/setlist/4S/s1.hex",
-     "kb": 58,
-     "sha256": "2acab48b2d1d7a0bda9663236ab3abc3ce4380ffbf02134794ce89bc027dcd8b"
+     "kb": 59,
+     "sha256": "2708d79f4479ec07db760976b8f3a460db7ef311eefb593b5b0dde7c2484bf10"
     },
     {
      "file": "firmware/setlist/4S/s2.hex",
-     "kb": 58,
-     "sha256": "2a099ab5ec3bcd6e873ddba736df8a98d51aadc80b8f907524b3ab78686eb0bd"
+     "kb": 59,
+     "sha256": "130a17255da2bf4f2b2f0983e13bbcc285fdad3cd5b53430cb976079dbfc37cc"
     },
     {
      "file": "firmware/setlist/4S/s3.hex",
-     "kb": 58,
-     "sha256": "5d4b55e89bd296ab6df01f7abf7450bb526ef02052643e1e5d4f28b5f44eae8f"
+     "kb": 59,
+     "sha256": "94bba06c86fe1c0c630f63b8665bc7373d35069fd798a44ab7643b993f32b336"
     }
    ]
   },
@@ -1020,6 +1020,66 @@
      "file": "firmware/setlist/Serv/s3.hex",
      "kb": 66,
      "sha256": "67661ecebdecdd15b534f560a146bb64910e4bc97201ae392878bba68c989b71"
+    }
+   ]
+  },
+  {
+   "id": "8b",
+   "name": "8b_OS",
+   "dir": "8b_OS_40",
+   "version": "0.3",
+   "desc": "dual 8-bit loops · granular playback · noise compression",
+   "descEn": "dual 8-bit loops · granular playback · noise compression",
+   "slots": [
+    {
+     "file": "firmware/setlist/8b/s0.hex",
+     "kb": 76,
+     "sha256": "599d327c6b22795032bcd4dd4fcd64690737eb2db8fc5a0f1107f1513639c4a0"
+    },
+    {
+     "file": "firmware/setlist/8b/s1.hex",
+     "kb": 76,
+     "sha256": "94d34b66b6b2e3ffe12568f549300fd4e37988ce470b38f7b8bb4cbcaf6ee3bc"
+    },
+    {
+     "file": "firmware/setlist/8b/s2.hex",
+     "kb": 76,
+     "sha256": "b1f9c8a6aac4a7b6ad985837110ec4c2bf896e31b72ac62272307a87eedd4a4b"
+    },
+    {
+     "file": "firmware/setlist/8b/s3.hex",
+     "kb": 76,
+     "sha256": "a489261dfd731afffbc2f4ad569b0ef1abf4d41243f06ab05e6bc5fce63c4e22"
+    }
+   ]
+  },
+  {
+   "id": "Klatka",
+   "name": "Klatka_OS",
+   "dir": "KlatkaOS_40",
+   "version": "0.2",
+   "desc": "noise avalanches · resonant filters · spring delay",
+   "descEn": "noise avalanches · resonant filters · spring delay",
+   "slots": [
+    {
+     "file": "firmware/setlist/Klatka/s0.hex",
+     "kb": 61,
+     "sha256": "51d1310411dc92039981111dba39af4affcaa9c6c95acf3d83550ebdee0de300"
+    },
+    {
+     "file": "firmware/setlist/Klatka/s1.hex",
+     "kb": 61,
+     "sha256": "de6eb0ea7de57ec0c3b7686ec16615142a7819274bd2f4abd9a2338ba51fc78e"
+    },
+    {
+     "file": "firmware/setlist/Klatka/s2.hex",
+     "kb": 61,
+     "sha256": "894ad58c432395e810cb0f363e05fbea7977089ca3b1979a769aba656615a81d"
+    },
+    {
+     "file": "firmware/setlist/Klatka/s3.hex",
+     "kb": 61,
+     "sha256": "07ffe18c313f5176bc75dab171b7c30960d015ad5d59d403b9f22b1db2bf4201"
     }
    ]
   }

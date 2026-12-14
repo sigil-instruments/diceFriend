@@ -1,6 +1,6 @@
 # English Quick Start cards
 
-34 one-page A4 cards in publication order.
+36 one-page A4 cards in publication order.
 
 [Complete 34-page collection](diceFriend_All_OS_Quick_Start_A4_EN.pdf)
 
@@ -38,3 +38,5 @@
 32. [Szmer_OS](Szmer_OS_Quick_Start_A4_EN.pdf)
 33. [Smear_OS](Smear_OS_Quick_Start_A4_EN.pdf)
 34. [Serv_OS](Serv_OS_Quick_Start_A4_EN.pdf)
+35. [8b_OS](8b_OS_Quick_Start_A4_EN.pdf)
+36. [Klatka_OS](KlatkaOS_Quick_Start_A4_EN.pdf)

@@ -1,6 +1,6 @@
 # 4S_OS - LEFT manual
 
-Version: 2026-09-18. Without SHIFT, P1 controls boundaries and internal clock; with SHIFT, it controls slope A rate. Hold DICE for about 1.8 seconds to change mode. TS opens and reshapes the shared four-slope network.
+Version: 2026-12-15. Without SHIFT, P1 controls boundaries and internal clock; with SHIFT, it controls slope A rate. Hold DICE for about 1.8 seconds to change mode. TS opens and reshapes the shared four-slope network.
 
 4S_OS is a four-slope cybernetic synthesis operating system for diceFriend. It is inspired by **Fourses by Ciat-Lonbarde**: four oscillating slopes influence one another through moving boundaries, collisions, transferred energy, and nonlinear feedback. 4S_OS is not a direct emulation. It develops the underlying idea into a diceFriend instrument with touch, CV, MIDI, randomization, stereo processing, and a control range shaped for musical performance.
 
@@ -23,10 +23,10 @@ After randomization or a layer change, the knobs use pickup behavior: a knob mus
 
 - **CV1** works as a trigger and clock input. Each rising edge opens or strikes the system and generates a new random parameter mutation.
 - **CV2** reacts to rising pulses as an additional trigger/clock source and also works as continuous modulation.
-- Every musical step received from CV or MIDI creates a new temporary configuration of the four slope rates, coupling, asymmetry, boundaries, shape, spectrum, feedback, and stereo spread.
+- Every CV step and MIDI Note On creates a new temporary configuration of the four slope rates, coupling, asymmetry, boundaries, shape, spectrum, feedback, and stereo spread.
 - A randomized step remains active until the next step; it does not return to the previous pitch after Note Off.
 - Incoming MIDI Note On triggers the system. Note number contributes to the random seed instead of transposing the complete network, while velocity controls the strength of the mutation.
-- Incoming MIDI Clock creates a new mutation on each musical step. Start and Continue wake the engine.
+- Incoming MIDI Clock quietly advances the internal state on each quarter note without striking the sound, so a running DAW clock does not add a regular click. In TS each clock step briefly opens the gate. Start and Continue reset the clock count.
 - CV1 and CV2 pulses generate short MIDI notes 36 and 37 on MIDI channel 1.
 - CV2 sends MIDI CC 74, pitch bend, and channel aftertouch with rate limiting.
 - When no external clock is present, 4S_OS can generate MIDI Clock from its internal speed setting.
@@ -107,7 +107,7 @@ Touch mode uses the same shared 4S_OS network, but closes its output until a tou
 
 ## Step Randomization
 
-Each MIDI Note On, musical MIDI Clock step, CV1 edge, or CV2 trigger produces a fresh parameter mutation. The physical knob positions remain the base character of the patch, while the step adds a randomized offset to:
+Each MIDI Note On, CV1 edge, or CV2 trigger produces a fresh parameter mutation. The physical knob positions remain the base character of the patch, while the step adds a randomized offset to:
 
 - all four slope rates;
 - coupling and asymmetry;

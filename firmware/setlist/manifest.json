@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-12-14 21:30",
+ "built": "2026-12-15 22:40",
  "os": [
   {
    "id": "Drzazga",
@@ -134,22 +134,22 @@
     {
      "file": "firmware/setlist/4S/s0.hex",
      "kb": 59,
-     "sha256": "c0882d2572fbddba137d95634c9e0e38c81746d0999c32e4dec9788cc28ca848"
+     "sha256": "c8d2fb4f87e17dd8f22b511b332de6375196836c5cb2c24a75f4e930962d1aa8"
     },
     {
      "file": "firmware/setlist/4S/s1.hex",
      "kb": 59,
-     "sha256": "2708d79f4479ec07db760976b8f3a460db7ef311eefb593b5b0dde7c2484bf10"
+     "sha256": "13d7c64db718c9d44385926a137491e17460eb8c8d861f40eb89c34c3926e1a7"
     },
     {
      "file": "firmware/setlist/4S/s2.hex",
      "kb": 59,
-     "sha256": "130a17255da2bf4f2b2f0983e13bbcc285fdad3cd5b53430cb976079dbfc37cc"
+     "sha256": "e52c79fa6dd6c00dd250400f9461e875385ee0ca387f7eeacb4163f2d40f5db0"
     },
     {
      "file": "firmware/setlist/4S/s3.hex",
      "kb": 59,
-     "sha256": "94bba06c86fe1c0c630f63b8665bc7373d35069fd798a44ab7643b993f32b336"
+     "sha256": "1555169767438a9fe00a39c7bc277ce2f8a359830e546d95b4cb100fd6d2214b"
     }
    ]
   },

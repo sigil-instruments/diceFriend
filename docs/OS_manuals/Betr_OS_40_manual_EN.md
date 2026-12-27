@@ -1,6 +1,6 @@
 # Betr_OS - LEFT manual
 
-Version: 2026-12-27 (v0.2). Hardware: diceFriend LEFT, Teensy 4.0.
+Version: 2026-12-27 (v0.3). Hardware: diceFriend LEFT, Teensy 4.0.
 
 Betr_OS teaches you what to expect and then betrays you. Three points wander over a map of just-intonation notes, led by loops of 5, 7 and 11 steps. They repeat, they settle, you get used to them. Then, after an uneven stretch of calm, the instrument breaks its own pattern: a wrong note that stays, a collapse, a shifted ground, a stutter. The longer the calm, the harder the blow. Constant chaos soon becomes predictable; this is unpredictability that needs your trust first.
 

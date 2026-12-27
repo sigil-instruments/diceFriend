@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": "0.7",
- "built": "2026-12-27 01:33",
+ "built": "2026-12-27 01:54",
  "os": [
   {
    "id": "Drzazga",
@@ -1087,29 +1087,29 @@
    "id": "Betr",
    "name": "Betr_OS",
    "dir": "Betr_OS_40",
-   "version": "0.2",
+   "version": "0.3",
    "desc": "drifting loops · pure intervals · sudden betrayals",
    "descEn": "drifting loops · pure intervals · sudden betrayals",
    "slots": [
     {
      "file": "firmware/setlist/Betr/s0.hex",
      "kb": 93,
-     "sha256": "aa64b4106a0f94ec2c85b786f32a1f4ec913bc52f770695dbeb79db423b5d5dd"
+     "sha256": "78dbbc3e79c02090537c19cb5a81a1747135ce7bf1c17a68fa1c70b74a8aa92b"
     },
     {
      "file": "firmware/setlist/Betr/s1.hex",
      "kb": 93,
-     "sha256": "87057d608c169a37909aac54f8ddee71fcedfaa9a008a6d87cad3ea91ff0bfca"
+     "sha256": "b9caf37409efac90763ff3acf03c9967966fdeb2acf5c09192576d606c1fce6d"
     },
     {
      "file": "firmware/setlist/Betr/s2.hex",
      "kb": 93,
-     "sha256": "d013d3cd21d94056398f17d4bcbdb78a18040d85fa926ae044c188617710e24f"
+     "sha256": "53a49fd07259985ea1ef3faf0b0594432224531810f28c337d00c848598c67ed"
     },
     {
      "file": "firmware/setlist/Betr/s3.hex",
      "kb": 93,
-     "sha256": "db25e4a6c530ca4dd9bd13fd3adbf43435b0f6f8ebc2c4b1091129eb7bd2d2d5"
+     "sha256": "1620de9ef2232d2c4d7b8a016284bd7cea88148212cdd3949af304d59b6f7ab5"
     }
    ]
   }

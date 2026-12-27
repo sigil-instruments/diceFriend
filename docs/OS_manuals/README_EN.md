@@ -42,3 +42,4 @@ Updated 2026-11-29. 32 OS packages in publication order.
 [Quick Start cards and complete collection](Quick_Start_Cards_A4_EN/README.md)
 | 35 | 8b_OS | [Markdown](8b_OS_40_manual_EN.md) | [PDF](pdf/EN/8b_OS_40_manual_EN.pdf) |
 | 36 | Klatka_OS | [Markdown](KlatkaOS_40_manual_EN.md) | [PDF](pdf/EN/KlatkaOS_40_manual_EN.pdf) |
+| 37 | Betr_OS | [Markdown](Betr_OS_40_manual_EN.md) | [PDF](pdf/EN/Betr_OS_40_manual_EN.pdf) |

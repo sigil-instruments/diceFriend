@@ -1,10 +1,10 @@
 # Firmware
 
-36 diceFriend OS packages in publication order.
+37 diceFriend OS packages in publication order.
 
 [Setlist generator - four OSes in one firmware](https://dicefriend.sdrift.net/setlist?lang=en)
 
-The generator contains all 36 OSes, including Mieso_OS. Choose four OSes and download one HEX file to switch between them on diceFriend without a computer.
+The generator contains all 37 OSes, including Mieso_OS. Choose four OSes and download one HEX file to switch between them on diceFriend without a computer.
 
 | No. | OS | Description | Downloads |
 |---|---|---|---|
@@ -44,3 +44,4 @@ The generator contains all 36 OSes, including Mieso_OS. Choose four OSes and dow
 | 34 | Serv_OS | A small Serge-style patch in a box. Not one timbre but a closed system of slope generators, pinged resonant filters, a wave multiplier, smooth and stepped randomness and a resonator bank that modulate each other. Three engines, one per pad: CHIRP twitters with gliding, ring-modulated pings, RATTLE bounces like a ball until it runs down into a buzzing rattle, STATIC cracks and burbles in a small metal room. A pad touch fires its engine and travels on through the patch cables; holding it winds the engine up. DICE re-patches the cables, and INSTABILITY takes the whole thing from steady to the edge of chaos. | [HEX](Serv_OS_40_L.hex) · [Manual](../docs/OS_manuals/Serv_OS_40_manual_EN.md) · [PDF](../docs/OS_manuals/pdf/EN/Serv_OS_40_manual_EN.pdf) · [Quick Start](../docs/OS_manuals/Quick_Start_Cards_A4_EN/Serv_OS_Quick_Start_A4_EN.pdf) |
 | 35 | 8b_OS | Record two short loops from a stream of broken melodies, radio static and field sounds. Run them backwards at different speeds, then turn up DUSICIEL to pull the noise between notes into the foreground. A roll of DICE scatters the grains and leaves bit flips in the loops. | [HEX](8b_OS_40_L.hex) · [Manual](../docs/OS_manuals/8b_OS_40_manual_EN.md) · [PDF](../docs/OS_manuals/pdf/EN/8b_OS_40_manual_EN.pdf) · [Quick Start](../docs/OS_manuals/Quick_Start_Cards_A4_EN/8b_OS_Quick_Start_A4_EN.pdf) |
 | 36 | Klatka_OS | A handful of dry clicks can grow into an avalanche. Three resonant filters give each hit a pitch, and a spring in the delay loop keeps changing the tail. Freeze a fragment, shake the tuning or squeeze the sound with the CAGE compressor. | [HEX](KlatkaOS_40_L.hex) · [Manual](../docs/OS_manuals/KlatkaOS_40_manual_EN.md) · [PDF](../docs/OS_manuals/pdf/EN/KlatkaOS_40_manual_EN.pdf) · [Quick Start](../docs/OS_manuals/Quick_Start_Cards_A4_EN/KlatkaOS_Quick_Start_A4_EN.pdf) |
+| 37 | Betr_OS | Three points wander over a map of pure intervals in loops of 5, 7 and 11 steps. Just when you know the pattern, Betr_OS breaks it: a wrong note that stays, a frozen tail, a shifted ground. SWARM pulls the points together, BETRAY decides how long you can trust them. | [HEX](Betr_OS_40_L.hex) · [Manual](../docs/OS_manuals/Betr_OS_40_manual_EN.md) · [PDF](../docs/OS_manuals/pdf/EN/Betr_OS_40_manual_EN.pdf) · [Quick Start](../docs/OS_manuals/Quick_Start_Cards_A4_EN/Betr_OS_Quick_Start_A4_EN.pdf) |
